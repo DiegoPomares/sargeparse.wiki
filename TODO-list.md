@@ -1,4 +1,3 @@
-# TODO list
 ## Features
 - Documentation (Sphynx)
 - Autocompletion
@@ -9,3 +8,6 @@
 
 ## Fixes
 - prevent mutex arguments from having different settings for 'group' and 'global'
+
+## Improvements
+- Make a class out of the __data_ ChainMap
