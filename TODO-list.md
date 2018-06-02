@@ -1,5 +1,5 @@
 ## Features
-- Documentation (Sphynx)
+- Documentation (Sphynx) + Github Pages
 - Autocompletion
 - Per argument _show_default_ for help message default True
 - Combo groups (when different number of optional flags should provide the same total amount of args)
