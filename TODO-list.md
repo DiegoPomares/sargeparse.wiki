@@ -8,7 +8,7 @@
 - prevent mutex arguments from having different settings for 'group' and 'global'
 
 ## Improvements
-- The add only one dict per _Parser_ via _ArgumentParser.set_defaults()_. Instead of having defaults, callback ,and parser_label, add just one with the parser_label, and put everything in there.
+-
 
 ## Revisit
 - Make a class out of the __data_ ChainMap
