@@ -10,4 +10,4 @@
 
 ## Revisit
 - More Tests
-- Add extra arguments (just envvar/config/default and *NO* CLI) as regular arguments, while using names=sargeparse.suppress
+- Add extra arguments (just envvar/config/default and **NO CLI**) as regular arguments, while using names=sargeparse.suppress
