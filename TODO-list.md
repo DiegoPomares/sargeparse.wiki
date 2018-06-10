@@ -6,7 +6,7 @@
 - prevent mutex arguments from having different settings for 'group' and 'global'
 
 ## Improvements
--
+- reimplement -h/--help _add_help_ = False
 
 ## Revisit
 - More Tests
