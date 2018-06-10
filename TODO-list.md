@@ -7,6 +7,7 @@
 
 ## Improvements
 - reimplement -h/--help _add_help_ = False
+- maybe, ditch default group in favor of _general options_
 
 ## Revisit
 - More Tests
