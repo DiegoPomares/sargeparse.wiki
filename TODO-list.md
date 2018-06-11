@@ -5,6 +5,7 @@
 
 ## Fixes
 - prevent mutex arguments from having different settings for 'group' and 'global'
+- Default value should be a list whenever nargs is one of int, '*', '+', sargeparse.remainder
 
 ## Improvements
 - reimplement -h/--help _add_help_ = False
