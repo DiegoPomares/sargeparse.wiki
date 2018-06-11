@@ -1,6 +1,7 @@
 ## Features
 - Documentation (Sphynx) + Github Pages
 - Autocompletion
+- -h/--help show short help, _help_ command shows a manpage
 
 ## Fixes
 - prevent mutex arguments from having different settings for 'group' and 'global'
