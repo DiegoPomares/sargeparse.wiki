@@ -8,8 +8,7 @@
 - validate default value is a _list_ whenever _nargs_ is one of int, '*', '+', sargeparse.remainder
 
 ## Improvements
-- reimplement -h/--help _add_help_ = False
-- maybe, ditch default group in favor of _general options_
+- reimplement -h/--help with _add_help_ = False
 
 ## Revisit
 - More Tests
