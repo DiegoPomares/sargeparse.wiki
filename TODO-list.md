@@ -1,5 +1,5 @@
 ## Features
-- Documentation (Sphynx) + Github Pages
+- Documentation (Sphynx) + Readthedocs
 - Autocompletion
 - -h/--help show short help, _help_ command shows a manpage
 
@@ -10,5 +10,5 @@
 - 
 
 ## Revisit
-- More Tests
+- Finish adding Tests
 - Add extra arguments (just envvar/config/default and **NO CLI**) as regular arguments, while using names=sargeparse.suppress
